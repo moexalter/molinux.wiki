@@ -1,4 +1,4 @@
-### ## _**# How to Customize the Grub Boot Menu**_
+_**### How to Customize the Grub Boot Menu**_
 
 To install grub customizer 
 1) On Arch, Manjaro, and compatible distributions, use:
