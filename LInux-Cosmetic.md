@@ -1,0 +1,13 @@
+### ## _**# How to Customize the Grub Boot Menu**_
+
+To install grub customizer 
+1) On Arch, Manjaro, and compatible distributions, use:
+sudo pacman -S grub-customizer
+
+2) On Fedora, you can try:
+sudo dnf install grub-customizer
+
+3) On Debian, Ubuntu, and compatible distributions, you can bring it on board with:
+sudo apt install grub-customizer
+
+after installation do sudo update-grub
