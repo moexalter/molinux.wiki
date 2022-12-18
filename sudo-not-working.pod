@@ -1,0 +1,14 @@
+https://www.linuxuprising.com/2019/09/fix-username-is-not-in-sudoers-file.html
+
+$ sudo apt update
+[sudo] password for mo:
+mo is not in the sudoers file.  This incident will be reported.
+
+how to resolve above error - mo is not in sudoers file
+
+to get into root login just type su -
+
+then if needed add
+
+usermod -aG sudo mo
+exit
