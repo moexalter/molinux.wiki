@@ -1,4 +1,5 @@
 > on centos9 stream i tried below commands
+https://cuongquach.com/install-proxychains-to-hide-real-ip.html
 
 1. [root@localhost ~]# sudo dnf install epel-release -y 
 1. [root@localhost ~]# yum install -y git
