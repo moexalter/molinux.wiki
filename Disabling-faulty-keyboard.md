@@ -16,20 +16,21 @@ do this in centos 7
 $sudo nano /etc/default/grub
 
 just add this line
-GRUB_CMDLINE_LINUX_DEFAULT="quiet splash i8042.nokbd"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash i8042.nokbd1`q1`"
 
 something like this
 
-GRUB_TIMEOUT=5
-GRUB_DISTRIBUTOR="$(sed 's, release .*$,,g' /etc/system-release)"
-GRUB_DEFAULT=saved
-GRUB_DISABLE_SUBMENU=true
-GRUB_TERMINAL_OUTPUT="console"
-GRUB_CMDLINE_LINUX="crashkernel=auto rd.lvm.lv=centos/root rd.lvm.lv=centos/swa$
-GRUB_CMDLINE_LINUX_DEFAULT="quiet splash i8042.nokbd"
-GRUB_DISABLE_RECOVERY="true"
+1. > GRUB_TIMEOUT=5
+1. > GRUB_DISTRIBUTOR="$(sed 's, release .*$,,g' /etc/system-release)"
+1. > GRUB_DEFAULT=saved
+1. > GRUB_DISABLE_SUBMENU=true
+1. > GRUB_TERMINAL_OUTPUT="console"
+1. > GRUB_CMDLINE_LINUX="crashkernel=auto rd.lvm.lv=centos/root rd.lvm.lv=centos/swa$
+1. > GRUB_CMDLINE_LINUX_DEFAULT="quiet splash i8042.nokbd"
+1. > GRUB_DISABLE_RECOVERY="true"
 
 to update grub use below command
 
-Type the following command as root user: sudo grub2-mkconfig -o /boot/grub2/grub.cfg
-Reboot your Linux box. sudo reboot
+1. Type the following command as root user: 
+1. sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+1. Reboot your Linux box. sudo reboot
