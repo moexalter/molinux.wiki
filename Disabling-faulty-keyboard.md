@@ -34,3 +34,10 @@ to update grub use below command
 1. Type the following command as root user: 
 1. sudo grub2-mkconfig -o /boot/grub2/grub.cfg
 1. Reboot your Linux box. sudo reboot
+
+and in centos 9 stream the below command worked
+* [root@localhost ~]# sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+* Generating grub configuration file ...
+* Adding boot menu entry for UEFI Firmware Settings ...
+* done
+* [root@localhost ~]# 
