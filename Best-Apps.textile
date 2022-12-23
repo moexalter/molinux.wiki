@@ -13,3 +13,13 @@ from playstore download and install snapdrop
 
 in your PC type https://snapdrop.net/ and save the video or pic from pc
 note : both devices should be in same wifi network
+===========================
+3. Tellurium
+to send whatsapp msg to a new number without saving that number
+===========================
+4. Screenmaster
+best screenshot app, were you can blur some part of the image or add arrow or just highlight particular area
+===========================
+===========================
+===========================
+===========================
