@@ -1,0 +1,15 @@
+1. to download instagram reels or youtube videos
+just install fdroid and search for seals (by author junkfood)
+it is also available in https://github.com/JunkFood02/Seal/releases/tag/v1.3.5
+
+click 3 dots on the video you want to download, and click on share and select "seal"
+it will ask you to download, click on download thats all 
+
+you can change the settings as via wifi or data and video resolution etc...
+
+===========================
+2. file transfer from device to device
+from playstore download and install snapdrop
+
+in your PC type https://snapdrop.net/ and save the video or pic from pc
+note : both devices should be in same wifi network
