@@ -1,9 +1,8 @@
-### on centos
+### on centos - VLC Installation 
 
 https://www.videolan.org/vlc/download-redhat.html
 
 for 2nd and 3rd command, just replace 8 by 7 or 9, as per the centos you have example centos 7 or centos 9
-
   
 * su -
 * yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
@@ -11,3 +10,10 @@ for 2nd and 3rd command, just replace 8 by 7 or 9, as per the centos you have ex
 * yum install vlc
 * yum install vlc-core (for minimal headless/server install)
 * yum install python-vlc (optionals)
+
+### on centos - qBitTorrent Installation
+https://flathub.org/apps/details/org.qbittorrent.qBittorrent
+* CLICK On Install it will download org.qbittorrent.qBittorrent.flatpakref file into downloads folder
+* go to download folder and right click on file name it will show "open with software install
+* 
+* su -
