@@ -1,3 +1,7 @@
+Install cleaning application
+
+1. sudo yum install bleachbit
+
 To delete unnecessary files and programs:
 
 PYTHON
