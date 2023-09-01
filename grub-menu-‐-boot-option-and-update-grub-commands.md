@@ -16,6 +16,7 @@ Then, press CTRL + X to exit nano.
 Finally, update GRUB with 
 
 > sudo readlink -e /etc/grub2.cfg 
+
 > sudo grub2-mkconfig --output /boot/grub2/grub.cfg
 
 
