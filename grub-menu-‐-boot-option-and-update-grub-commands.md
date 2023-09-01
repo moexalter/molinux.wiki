@@ -15,8 +15,8 @@ by default i saw GRUB_DEFAULT=save in centos9, change if to GRUB_DEFAULT=3, if W
 Then, press CTRL + X to exit nano.
 Finally, update GRUB with 
 
-> $ sudo readlink -e /etc/grub2.cfg 
-> $ sudo grub2-mkconfig --output /boot/grub2/grub.cfg
+> sudo readlink -e /etc/grub2.cfg 
+> sudo grub2-mkconfig --output /boot/grub2/grub.cfg
 
 
 _** How to Customize the Grub Boot Menu**_
