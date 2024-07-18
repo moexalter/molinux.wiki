@@ -11,6 +11,7 @@ $ sudo update-grub
 ==================
 
 ARCH LINUX
+
 sudo nano /etc/default/grub
 remember remove double quotation sign that is after loglevel=3 and add quiet splash i8042.nokbd"
 below command for grub update
@@ -19,6 +20,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 =========================
 CENTOS 7
+
 
 $sudo nano /etc/default/grub
 
