@@ -19,6 +19,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 
 =========================
+
 CENTOS 7
 
 
