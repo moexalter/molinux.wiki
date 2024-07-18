@@ -8,9 +8,14 @@ GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 quiet splash i8042.nokbd"
 
 $ sudo update-grub 
 
-(grub update will not work in Arch Linux, you have to install yay then it will work)
+==================
+ARCH LINUX
+sudo nano /etc/default/grub
+remember remove double quotation sign that is after loglevel=3 and add quiet splash i8042.nokbd"
+below command for grub update
+sudo grub-mkconfig -o /boot/grub/grub.cfg
 
-====
+=========================
 do this in centos 7
 
 $sudo nano /etc/default/grub
