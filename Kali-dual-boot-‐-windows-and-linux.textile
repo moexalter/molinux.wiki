@@ -1,0 +1,18 @@
+Use balenaEtcher-2.1.0.Setup to create a usb bootable disk of kali linux
+Make disk partition , have the biggest partition and it should show as unallocated (if C is 100GB then this unallocated must be 130GB)
+Disable secure boot from the BIOS
+Don’t use graphical method, just use “Install” option
+Select all options, including connecting to intenet
+When disk options comes select the first one, it should be like “use the largest continuous free space”
+Then select “all files in one partition (recommended for new users)
+(it will take everything grub, swap etc)
+Write changes to disk, select YES
+It will install base OS
+Now we need to select software to install
+Desktop, xfce, gnome, kdeplasma don’t select anything just press tab it will come to continue hit it
+Any issues comes uncheck top 10 and default recommended tools and hit continue (later use Sudo install kali-linux-default)
+Installation complete, remove USB and reboot
+You will see first kali then windows in boot menu
+
+Sudo apt update
+Sudo apt upgrade
